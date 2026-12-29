@@ -19,4 +19,4 @@ We're still building it, and it can't be installed yet. For now it's shared priv
 
 ---
 
-AGH DNS Manager is an independent project. AdGuard doesn't make, endorse or support it.
+AGH DNS Manager is a FriendlyDev product. It's independent: AdGuard doesn't make, endorse or support it.
