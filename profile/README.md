@@ -15,7 +15,9 @@ It uses [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) and [Unbound]
 
 ## Where it's at
 
-We're still building it, and it can't be installed yet. For now it's shared privately, so you won't see the code here.
+It's built and passes its tests. Nobody has installed it from scratch yet, so there's no public download. For now it's shared privately, so you won't see the code here.
+
+There's more on [the website](https://agh-dns.github.io).
 
 ---
 
